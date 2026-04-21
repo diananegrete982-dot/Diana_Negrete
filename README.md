@@ -11,4 +11,5 @@ I am a newly graduated Network Technician building  my professional profile on G
 To continue growing in IT support, network administration, and automation.
 
 ## Projects
-Here I will publish labs, practical exercises, and technical documentation.
+## Projects
+Here I will publish networking labs, Cisco Packet Tracer projects, technical documentation related to network administration and automation and AI Google Antigravity labs.
