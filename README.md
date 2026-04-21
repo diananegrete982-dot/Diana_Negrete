@@ -5,7 +5,7 @@ I am a newly graduated Network Technician and I am building my professional prof
 ## About Me
 - Interested in Cisco, network administration, and automation
 - Knowledge of TCP/IP, DNS, IP addressing, and technical support
-- Currently learning GitHub, Linux, and technical documentation
+- Currently learning GitHub, Linux, and technical documentation.
 
 ## Objective
 To continue growing in IT support, network administration, and automation.
