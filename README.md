@@ -1,6 +1,6 @@
-# Hi, I'm Diana_Negrete
+# Hi, I'm Diana Negrete
 
-I am a newly graduated Network Technician and I am building my professional profile on GitHub.
+I am a newly graduated Network Technician building  my professional profile on GitHub.
 
 ## About Me
 - Interested in Cisco, network administration, and automation
